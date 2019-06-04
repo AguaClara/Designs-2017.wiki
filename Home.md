@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="google-translate-customization" content="83e67a6b15b1498d-5314aa30338624c7-g76adecd81b3f7d05-25"></meta>
+</head>
+<body>
+     AguaClara is dedicated to designing affordable community-owned water treatment systems that may be implemented worldwide. We provide, free of charge, our web-based design tool and the accompanying information to qualified regional or national <a href=https://confluence.cornell.edu/display/AGUACLARA/Implementation+Partners>implementation partners</a> who provide design/build/operate/train/transfer services. To ensure quality implementation we provide engineering support, design customization, performance monitoring, and certification. Prior to  implementation of any AguaClara technologies, please contact AguaClara <a href=mailto:AguaClara@cornell.edu?Subject=Implementation%20Partner%20Inquiry>Design Experts</a> to learn about our engineering support services. IN NO EVENT SHALL CCTEC, CORNELL UNIVERSITY, OR THEIR EMPLOYEES BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF WORK AND ITS ASSOCIATED COPYRIGHTS, EVEN IF CCTEC OR CORNELL MAY HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+<br>
+<a rel=license href=http://creativecommons.org/licenses/by-sa/4.0/><img alt=Creative Commons License style=border-width:0 src=https://i.creativecommons.org/l/by-sa/4.0/88x31.png /></a><br />This work is licensed under a <a rel=license href=http://creativecommons.org/licenses/by-sa/4.0/>Creative Commons Attribution-ShareAlike 4.0 International License</a>.<p>The EtFlocSedFi design method was requested on 7/19/2018 5:57:33 PM. The version of Mathcad code used to generate this design was  7667.</p><p>The value of Q.Plant was 12.000 L/s.</p><p>The value of HL.FlocMax was 0.400 m.</p><p>The value of H.SedSlopesToFlocWeirMin was 0.250 m.</p><p>The value of T.FlocSlab was 0.150 m.</p><p>The value of T.SedWall was 0.150 m.</p><p>The value of T.SedDividingWall was 0.150 m.</p><p>The value of T.SedChannelWall was 0.150 m.</p><p>The value of T.FlocWall was 0.150 m.</p><p>The value of T.FlocDividingWall was 0.150 m.</p><p>The value of T.FiWall was 0.250 m.</p><p>The value of T.FiBoxWall was 0.150 m.</p><p>The value of T.PlantWall was 0.150 m.</p><p>The value of T.PlantFloor was 0.200 m.</p><p>The value of T.ChemSlab was 0.200 m.</p><p>The value of T.DrainChannelWall was 0.150 m.</p><p>The value of C.CoagDoseMax was 40.000 mg/L.</p><p>The value of C.ChlorDoseAve was 1.000 mg/L.</p><li><a href="About.html">About.html</a></li>
+<li><a href="EtFlocSedFi English.docx">EtFlocSedFi English.docx</a></li>
+<li><a href="EtFlocSedFi English.pdf">EtFlocSedFi English.pdf</a></li>
+<li><a href="EtFlocSedFi Spanish.docx">EtFlocSedFi Spanish.docx</a></li>
+<li><a href="EtFlocSedFi Spanish.pdf">EtFlocSedFi Spanish.pdf</a></li>
+<li><a href="EtFlocSedFi.dwg">EtFlocSedFi.dwg</a></li>
+<li><a href="EtFlocSedFi.txt">EtFlocSedFi.txt</a></li>
+<img src="EtFlocSedFi_f.png"/><img src="EtFlocSedFi_r.png"/><img src="EtFlocSedFi_sw.png"/><img src="EtFlocSedFi_t.png"/><img src="EtFlocSedFiEt_f.png"/><img src="EtFlocSedFiEt_r.png"/><img src="EtFlocSedFiEt_sw.png"/><img src="EtFlocSedFiEt_t.png"/><img src="EtFlocSedFiFilter_f.png"/><img src="EtFlocSedFiFilter_r.png"/><img src="EtFlocSedFiFilter_sw.png"/><img src="EtFlocSedFiFilter_t.png"/><img src="EtFlocSedFiFloc_f.png"/><img src="EtFlocSedFiFloc_r.png"/><img src="EtFlocSedFiFloc_sw.png"/><img src="EtFlocSedFiFloc_t.png"/><img src="EtFlocSedFiOperator_f.png"/><img src="EtFlocSedFiOperator_r.png"/><img src="EtFlocSedFiOperator_sw.png"/><img src="EtFlocSedFiOperator_t.png"/><img src="EtFlocSedFiSed_f.png"/><img src="EtFlocSedFiSed_r.png"/><img src="EtFlocSedFiSed_sw.png"/><img src="EtFlocSedFiSed_t.png"/><br /><a href="../../"> Request new design</a><br /><a href="../../../"> Browse available methods</a></body>
+
+</html
